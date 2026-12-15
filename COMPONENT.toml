@@ -1,0 +1,16 @@
+[component]
+name = "SigmaOS-list-unreleased"
+tier = 3
+stability = "beta"
+language = "rust"
+description = "list-unreleased-compatible scanner for debian/changelog UNRELEASED entries (devscripts)"
+upstream = []
+
+[contract]
+provides = ["list-unreleased", "sigmaos-list-unreleased"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "cargo test"
+next_milestone = "none"

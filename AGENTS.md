@@ -1,0 +1,31 @@
+# AGENTS.md — SigmaOS-list-unreleased
+
+## Build & Test
+
+```sh
+cargo build
+cargo test
+cargo clippy --all-targets -- -D warnings
+cargo fmt --check
+```
+
+## Rules
+
+- No unsafe code (`#!*` forbid not needed; no unsafe blocks).
+- No hardcoded secrets — env vars or secret manager only.
+- GPL-3.0-or-later. SigmaOS identity only; no upstream project references.
+- Single `main` branch; tests follow AAA pattern.
+- Component manifest: `COMPONENT.toml`. Interconnect: `tools-sigmaos.sh`.
+- NO DEMO & NO STUB — real working code only.
+- Fidelity target: byte-identical observable behaviour vs the reference
+  tool where applicable.
+
+## Component notes
+
+- `list-unreleased`-compatible scanner: finds directories containing
+  `debian/changelog` whose first line mentions UNRELEASED, lists them
+  (or prints entries with `-c`), `-R` disables recursion.
+- Replicates reference quirks: `find`-style `‘path’` error messages,
+  IFS word-splitting of paths containing whitespace, VCS-dir exclusion
+  via full-path regex semantics, blank line for empty result sets, and
+  multi-UNRELEASED changelog error path.

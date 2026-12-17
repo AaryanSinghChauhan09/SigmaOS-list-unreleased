@@ -29,3 +29,7 @@ cargo fmt --check
   IFS word-splitting of paths containing whitespace, VCS-dir exclusion
   via full-path regex semantics, blank line for empty result sets, and
   multi-UNRELEASED changelog error path.
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-list-unreleased-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.

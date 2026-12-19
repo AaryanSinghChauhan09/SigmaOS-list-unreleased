@@ -1,6 +1,6 @@
 ---
 name: sigmaos-list-unreleased-maintenance
-description: Maintain SigmaOS-list-unreleased (system): list-unreleased-compatible scanner for debian/changelog UNRELEASED entries (devscripts)
+description: "Maintain SigmaOS-list-unreleased (system): list-unreleased-compatible scanner for debian/changelog UNRELEASED entries (devscripts)"
 ---
 
 # SigmaOS-list-unreleased Maintenance & Parity Skill

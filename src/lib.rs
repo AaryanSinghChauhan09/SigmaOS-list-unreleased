@@ -1,5 +1,6 @@
-//! list-unreleased-compatible scanner for `debian/changelog` UNRELEASED
-//! entries — a faithful port of the devscripts shell script.
+// SPDX-License-Identifier: GPL-3.0-or-later
+#![forbid(unsafe_code)]
+//! list-unreleased-compatible scanner for `debian/changelog` UNRELEASED entries.
 
 use std::fs;
 use std::io::{self, Write};

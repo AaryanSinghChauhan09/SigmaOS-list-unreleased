@@ -8,11 +8,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-list-unreleased
 - **Description:** list-unreleased-compatible scanner for debian/changelog UNRELEASED entries (devscripts)
-- **Implementation:** Rust crate — 2 source file(s), ~271 LOC
+- **Implementation:** Rust — 3 source file(s), ~391 LOC + 1 shell script(s), ~78 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 1
 - **Last commit:** docs(readme): regenerate from component state + real CLI usage (2026-12-21)
-- **Working tree:** clean
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 

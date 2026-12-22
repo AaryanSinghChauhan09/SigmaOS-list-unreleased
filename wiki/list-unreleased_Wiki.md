@@ -6,7 +6,7 @@ list-unreleased-compatible scanner for debian/changelog UNRELEASED entries (devs
 
 SigmaOS-list-unreleased is a SigmaOS component. **Language:** rust · **Tier:** 3 · **Stability:** beta
 
-**Provides:** `list-unreleased` `sigmaos-list-unreleased`
+**Provides:** `list-unreleased`, `sigmaos-list-unreleased`
 
 **Depends on:** (none)
 

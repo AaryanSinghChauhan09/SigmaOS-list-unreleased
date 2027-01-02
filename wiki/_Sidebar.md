@@ -1,6 +1,7 @@
 ## SigmaOS-list-unreleased
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-list-unreleased — Development Plan
 - [list-unreleased_Wiki](list-unreleased_Wiki.md) — SigmaOS-list-unreleased Component Wiki
 - [Regression-matrix](Regression-matrix.md) — SigmaOS-SigmaOS-list-unreleased — Regression Matrix
 - [SIGMAOS-LIST-UNRELEASED_Wiki](SIGMAOS-LIST-UNRELEASED_Wiki.md) — SigmaOS-SigmaOS-list-unreleased Component Wiki
